@@ -1,0 +1,27 @@
+Base_ID,Military_Housing_Area,E5_With_Dependents_Monthly_USD,E5_Without_Dependents_Monthly_USD
+us_avg,US National Average (Custom / Estimate),2150,1740
+barracks,On-Base Barracks / Dorms ($0 BAH),0,0
+liberty,"Fort Liberty (Bragg), NC — MHA NC190",1860,1510
+cavazos,"Fort Cavazos (Hood), TX — MHA TX279",1710,1380
+campbell,"Fort Campbell, KY/TN — MHA KY106",1740,1410
+carson,"Fort Carson / Colorado Springs, CO",2280,1860
+jblm,"Joint Base Lewis-McChord (JBLM), WA",2580,2110
+norfolk,"Naval Station Norfolk / Virginia Beach, VA",2490,2010
+pentagon,"Pentagon / Washington, DC — MHA DC053",3180,2620
+sandiego,"Naval Base San Diego / Miramar, CA",3680,2940
+pendleton,"Camp Pendleton, CA — MHA CA024",3540,2820
+honolulu,"JB Pearl Harbor-Hickam / Schofield, HI",3420,2790
+jbsa,"JB San Antonio (Lackland / Fort Sam), TX",2010,1620
+bliss,"Fort Bliss / El Paso, TX — MHA TX277",1680,1350
+moore,"Fort Moore (Benning), GA — MHA GA074",1770,1430
+eisenhower,"Fort Eisenhower (Gordon), GA — MHA GA072",1830,1490
+stewart,"Fort Stewart / Hunter AAF, GA",1920,1550
+lejeune,"Camp Lejeune / Jacksonville, NC",1800,1450
+eglin,"Eglin AFB / Hurlburt Field, FL",2340,1890
+macdill,"MacDill AFB / Tampa, FL — MHA FL067",2670,2190
+jax,"NAS Jacksonville / Mayport, FL",2220,1810
+nellis,"Nellis AFB / Las Vegas, NV — MHA NV185",2250,1830
+luke,"Luke AFB / Phoenix, AZ — MHA AZ012",2370,1920
+wrightpat,"Wright-Patterson AFB / Dayton, OH",1770,1420
+jber,"JB Elmendorf-Richardson (JBER), AK",2640,2130
+meade,"Fort Meade / Annapolis, MD — MHA MD122",2820,2310
