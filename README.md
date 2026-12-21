@@ -12,9 +12,9 @@ Prefer an instant interactive calculator (with Reserve 4-MUTA drill pay, 26-base
 
 ---
 
-## Current Legislative Status (December 20, 2026)
+## Current Legislative Status (December 21, 2026)
 
-On **December 16, 2026**, the U.S. House of Representatives voted **205–216** to reject **H.R. 11244** (*FY2027 National Defense Authorization Act*), leaving final January 1, 2027 military basic pay rates **unfinalized**. Under `37 U.S.C. § 1009`, basic pay does not freeze at `0%`—the **3.6% statutory Employment Cost Index (ECI)** adjustment acts as the baseline fallback unless Congress enacts an alternative bill.
+On **December 16, 2026**, the U.S. House of Representatives voted **205–216** to reject **H.R. 11244** (*FY2027 National Defense Authorization Act*), and on **December 20, 2026**, a Senate procedural/cloture vote fell short (**56–42**), pushing final action into early 2027. Under `37 U.S.C. § 1009`, basic pay does not freeze at `0%`—the **3.6% statutory Employment Cost Index (ECI)** adjustment acts as the baseline fallback unless Congress enacts an alternative bill.
 
 ---
 
