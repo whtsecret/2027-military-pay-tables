@@ -1,6 +1,6 @@
 # 2027 Military Pay Tables (Open CSV & JSON Dataset)
 
-> **Updated December 20, 2026** — Clean, machine-readable **CSV & JSON** tables for all **27 U.S. DFAS pay grades** (`E-1`–`E-9`, `W-1`–`W-5`, `O-1E`–`O-3E`, `O-1`–`O-10`), anchored to the official **2026 DFAS baseline** and modeling all **3 active FY2027 legislative scenarios** with statutory pay caps applied.
+> **Updated December 24, 2026** — Clean, machine-readable **CSV & JSON** tables for all **27 U.S. DFAS pay grades** (`E-1`–`E-9`, `W-1`–`W-5`, `O-1E`–`O-3E`, `O-1`–`O-10`), anchored to the official **2026 DFAS baseline** and modeling all **3 active FY2027 legislative scenarios** with statutory pay caps applied.
 
 Prefer an instant interactive calculator (with Reserve 4-MUTA drill pay, 26-base BAH, state tax residence, special pays, and BRS vs. High-3 pension preview)?
 
@@ -9,6 +9,10 @@ Prefer an instant interactive calculator (with Reserve 4-MUTA drill pay, 26-base
 - **Reserve & National Guard Drill Pay (`1/4/48 MUTA + 14-Day AT`):** [2027 Reserve Drill Pay Calculator](https://2027militarypaycalculator.com/2027-reserve-drill-pay-calculator)
 - **26 Major U.S. Base Housing Allowances:** [2027 BAH Calculator](https://2027militarypaycalculator.com/2027-bah-calculator)
 - **E-5 / E-6 / E-7 NCO Breakdown:** [2027 E-5, E-6 & E-7 Military Pay](https://2027militarypaycalculator.com/2027-e5-e6-e7-military-pay)
+- **2027 BRS vs. High-3 & TSP Limits (`$24,500 → $25,500`):** [Retirement & TSP Matching Guide](https://2027militarypaycalculator.com/blog/2027-brs-vs-high-3-retirement-tsp-guide)
+- **Special & Incentive Pays (FSA, IDP, HDIP, Flight, Sea, FLPB):** [2027 Special Pay Rates Guide](https://2027militarypaycalculator.com/blog/2027-military-special-pay-rates-guide)
+- **Tax-Free Allowances (DFAS BAS & Meal Deductions):** [2027 BAH & BAS Guide](https://2027militarypaycalculator.com/bah-bas-2027)
+- **Data Anchors & Citations (`37 U.S.C. § 1009`, DFAS, DTMO, TSP):** [Sources & Methodology](https://2027militarypaycalculator.com/methodology)
 
 ---
 
